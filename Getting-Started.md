@@ -34,3 +34,42 @@ Click "Add new PoS" after confirming all the details are correct, and you'll be 
 ## Using Your PoS
 
 Now that your PoS is all set up and ready for ~trans~action~s~, go ahead and click on it's name in the list on the Master Dashboard
+
+_PICTURE/VIDEO INSERTED HERE_
+
+Now you're met with a couple links:
+
+* **Cashier Page** - This is a link to the page that your cashier will use to set up each crypto payment.
+* **Customer Page** - This is a link to the page that your customer-facing device will display, which will show the resulting QR code to the customer once the Cashier has input the payment information.
+* **Add new payments** - This is a link to a small form which allows you to add more crypto currency types that you'd like your PoS to support.
+* **Edit** - This is a link to a form which allows you to edit the PoS's name and other details after creation.
+
+Now that we know the basics of the PoS page, we can walk through a transaction!
+
+First, navigate to the Cashier Page.
+
+_PICTURE/VIDEO INSERTED HERE_
+
+Now you're given some options for cryptocurrencies based on what your PoS currently supports, as well as options as to the fiat currency your prices are based on. Pick the currencies relevant to you.
+
+_PICTURE/VIDEO INSERTED HERE_
+
+Now, simply enter the price of the good/service that the customer is paying for (you can make something up if you're just testing out the PoS of course).
+
+_PICTURE/VIDEO INSERTED HERE_
+
+Now click on "Pay". 
+
+_PICTURE/VIDEO INSERTED HERE_
+
+Now depending on your setup, you might be using one cashier-facing device and one customer-facing one. After clicking "Pay", the customer-facing device should display the proper transaction QR code (if the device has already been navigated to the customer page from the PoS menu).
+
+_PICTURE/VIDEO INSERTED HERE_
+
+If you're only using one device, you can use the switch at the top of the page to toggle between viewing the customer page or the cashier one, so you can switch to the customer page and display that to the customer for them to scan the QR code.
+
+_PICTURE/VIDEO INSERTED HERE_
+
+After the customer scans the QR code and completes the transaction, you should wait for the transaction to be confirmed on their wallet, and the proper amount should show up in your wallet for whichever cryptocurrency you used in the first step.
+
+You are now set-up to accept cryptocurrency payments, congratulations!
