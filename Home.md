@@ -1,0 +1,1 @@
+# Welcome to the Bitcoin Bay Crypto PoS wiki!
